@@ -1,0 +1,6 @@
+
+{
+  "name": "KW | User Activity Tracker",
+  "description": "A web and mobile application for tracking daily attendance, logging work activities, and answering daily questionnaires for teams.",
+  "requestFramePermissions": []
+}
