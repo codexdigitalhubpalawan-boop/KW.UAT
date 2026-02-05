@@ -1,4 +1,3 @@
-
 import React, { useState, useCallback, useMemo } from 'react';
 import { User, Role } from './types';
 import { MOCK_USERS } from './constants';
@@ -16,10 +15,7 @@ export const AuthContext = React.createContext<{
 });
 
 const App: React.FC = () => {
-  const [currentUser, setCurrentUser] = useState<User | null>(() => {
-    // For development, auto-login as an admin user.
-    return MOCK_USERS.find(u => u.role === Role.ADMIN) || null;
-  });
+  const [currentUser, setCurrentUser] = useState<User | null>(null);
 
   const login = useCallback((email: string, pass: string): boolean => {
     const user = MOCK_USERS.find(u => u.email === email && u.password === pass);
